@@ -7,3 +7,7 @@ build/
 PLC Simulation/
 project-00-setup/docker/mosquitto/config/passwd
 project-00-setup/docker/mosquitto/config/passwd.backup.pflCEN
+.venv/
+venv/
+*.zip.1
+project-02-multiprotocol-c/src/IoT_C
